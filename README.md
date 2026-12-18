@@ -9,7 +9,7 @@
 ![Paper](https://img.shields.io/badge/Paper-coming%20soon-lightgrey)
 ![Dataset](https://img.shields.io/badge/Dataset-coming%20soon-lightgrey)
 
-<p align="center"><img src="_assets/teaser.jpg" width="90%" alt="WalkHazard teaser: a delivery robot overturned and a wheelchair halted at sidewalk hazards; the same hazard reconstructed from the TLS reference, the iPhone LiDAR, DA3-Nested, and flat ground"></p>
+<p align="center"><img src="_assets/teaser.gif" width="800" alt="WalkHazard teaser: a delivery robot overturned and a wheelchair halted at sidewalk hazards; the same hazard reconstructed from the TLS reference, the iPhone LiDAR, DA3-Nested, and flat ground"></p>
 
 > **Status:** the dataset and evaluation code are being prepared for release. ⭐ Star or 👀 watch this repository to be notified when they are available.
 
