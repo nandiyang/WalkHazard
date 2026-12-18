@@ -11,7 +11,7 @@
 
 <p align="center"><img src="_assets/teaser.gif" width="800" alt="WalkHazard teaser: a delivery robot overturned and a wheelchair halted at sidewalk hazards; the same hazard reconstructed from the TLS reference, the iPhone LiDAR, DA3-Nested, and flat ground"></p>
 
-> **Status:** the dataset and evaluation code are being prepared for release. ⭐ Star or 👀 watch this repository to be notified when they are available.
+> **Status:** the dataset is being prepared for release. ⭐ Star or 👀 watch this repository to be notified when it is available.
 
 ## About
 
