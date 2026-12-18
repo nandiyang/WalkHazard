@@ -1,10 +1,15 @@
-# WalkHazard: A Benchmark for Sidewalk Hazard Reconstruction from Consumer Phone Captures
+# WalkHazard
 
-[Nandi Yang](#)<sup>1,\*</sup>, [Zhizheng Liu](https://bosmallear.github.io/)<sup>1,\*</sup>, [Liu Liu](https://lyons66.github.io/)<sup>2</sup>, [Bolei Zhou](https://boleizhou.github.io/)<sup>1</sup>
+**A Benchmark for Sidewalk Hazard Reconstruction from Consumer Phone Captures**
 
+[Nandi Yang](#)<sup>1,\*</sup>, [Zhizheng Liu](https://bosmallear.github.io/)<sup>1,\*</sup>, [Liu Liu](https://lyons66.github.io/)<sup>2</sup>, [Bolei Zhou](https://boleizhou.github.io/)<sup>1</sup><br>
 <sup>1</sup> University of California, Los Angeles, <sup>2</sup> Massachusetts Institute of Technology, <sup>\*</sup> Equal contribution
 
-**[Project page](https://vail.cs.ucla.edu/WalkHazard/)** | **Paper (coming soon)** | **Dataset (coming soon)**
+[![Project page](https://img.shields.io/badge/Project-page-blue)](https://vail.cs.ucla.edu/WalkHazard/)
+![Paper](https://img.shields.io/badge/Paper-coming%20soon-lightgrey)
+![Dataset](https://img.shields.io/badge/Dataset-coming%20soon-lightgrey)
+
+<p align="center"><img src="_assets/teaser.jpg" width="90%" alt="WalkHazard teaser: a delivery robot overturned and a wheelchair halted at sidewalk hazards; the same hazard reconstructed from the TLS reference, the iPhone LiDAR, DA3-Nested, and flat ground"></p>
 
 > **Status:** the dataset and evaluation code are being prepared for release. ⭐ Star or 👀 watch this repository to be notified when they are available.
 
